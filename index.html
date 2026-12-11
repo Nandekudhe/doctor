@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Aarav Sharma | Senior Cardiologist — Private Cardiac Care (Demo)</title>
+  <meta
+    name="description"
+    content="Concept showcase website for fictional senior cardiologist Dr. Aarav Sharma (MBBS, MD, DM Cardiology). Modern, patient-first cardiac consultation and preventive cardiology demo."
+  />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="Dr. Aarav Sharma | Senior Cardiologist (Demo Showcase)" />
+  <meta
+    property="og:description"
+    content="Compassionate cardiac care backed by modern medical technology and a patient-first approach. Sample healthcare website design showcase."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnect & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F294A'/%3E%3Cpath d='M16 24.5s-7.5-4.7-7.5-10.2A4.3 4.3 0 0 1 16 11a4.3 4.3 0 0 1 7.5 3.3c0 5.5-7.5 10.2-7.5 10.2z' fill='none' stroke='%2314B8A6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (Explicitly Marked Fictional Demo) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr. Aarav Sharma (Fictional Demo Profile)",
+      "medicalSpecialty": "Cardiology",
+      "description": "Fictional demonstration website showcasing healthcare web design for a senior cardiologist.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Suite 402, Meridian Heart & Wellness Pavilion, Panchsheel Park (Demo Address)",
+        "addressLocality": "New Delhi",
+        "postalCode": "110017",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Demo Notice Ribbon -->
+  <div class="demo-ribbon" role="region" aria-label="Website demonstration notice">
+    <div class="container demo-ribbon__inner">
+      <span class="demo-pill">Showcase Demo</span>
+      <p>
+        Fictional physician profile, sample credentials, and demo clinic data presented for healthcare web design demonstration only.
+      </p>
+    </div>
+  </div>
+
+  <!-- Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Dr. Aarav Sharma Cardiology Demo Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            <path d="M8.5 11.5h2l1.2-2.2 1.6 4.2 1.2-2h1.5" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Dr. Aarav Sharma</strong>
+          <span>Cardiology &bull; Private Practice Demo</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#appointment" class="btn btn-primary btn-sm nav-cta">Book Appointment</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation" class="mobile-drawer__nav">
+        <a href="#about" class="mobile-nav-link">About Dr. Sharma</a>
+        <a href="#services" class="mobile-nav-link">Medical Services</a>
+        <a href="#testimonials" class="mobile-nav-link">Sample Testimonials</a>
+        <a href="#contact" class="mobile-nav-link">Clinic &amp; Contact</a>
+        <a href="#appointment" class="btn btn-primary mobile-drawer__cta">Book an Appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero__bg-accent" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <div class="eyebrow-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Senior Cardiologist &bull; Fictional Profile</span>
+          </div>
+
+          <h1 class="hero__title">Your Health, Our Priority.</h1>
+
+          <p class="hero__subtitle">
+            Compassionate cardiac care backed by modern medical technology and a patient-first approach.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#appointment" class="btn btn-primary btn-lg">
+              Book an Appointment
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4.5 10h11M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+          </div>
+
+          <!-- Trust Highlights -->
+          <div class="trust-strip" aria-label="Clinic care pillars">
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </span>
+              <div>
+                <strong>Patient-focused care</strong>
+                <span>Unhurried visits built around trust</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12h3.5l2.5-6 4 12 2.5-6H21" />
+                </svg>
+              </span>
+              <div>
+                <strong>Modern medical facilities</strong>
+                <span>Precision diagnostics &amp; monitoring</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <span class="trust-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <div>
+                <strong>Personalized consultations</strong>
+                <span>Tailored prevention &amp; heart plans</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal data-reveal-delay="120">
+          <div class="portrait-frame">
+            <img
+              src="assets/dr-aarav-sharma.jpg"
+              alt="Portrait of fictional senior cardiologist Dr. Aarav Sharma in a white doctor coat with stethoscope"
+              class="portrait-frame__img"
+              width="768"
+              height="960"
+              loading="eager"
+            />
+            <div class="portrait-card">
+              <div class="portrait-card__header">
+                <span class="status-tag">Demo Profile</span>
+                <span class="credential-mini">MBBS, MD, DM</span>
+              </div>
+              <p class="portrait-card__name">Dr. Aarav Sharma</p>
+              <p class="portrait-card__role">Senior Cardiologist &bull; 12+ Years (Fictional)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Doctor Section -->
+    <section class="section section--tinted" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media" data-reveal>
+            <div class="clinic-frame">
+              <img
+                src="assets/clinic-interior.jpg"
+                alt="Calm modern private cardiology clinic lounge and diagnostic suite"
+                class="clinic-frame__img"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <div class="clinic-frame__caption">
+                <span>Private Cardiac Suite</span>
+                <span>Illustrative Demo Environment</span>
+              </div>
+            </div>
+
+            <div class="credentials-panel">
+              <div class="credentials-panel__head">
+                <span class="demo-tag">Fictional Demo Credentials</span>
+                <span class="credentials-panel__note">For portfolio showcase only</span>
+              </div>
+              <dl class="credentials-list">
+                <div>
+                  <dt>Doctor Name</dt>
+                  <dd>Dr. Aarav Sharma</dd>
+                </div>
+                <div>
+                  <dt>Specialization</dt>
+                  <dd>Cardiology</dd>
+                </div>
+                <div>
+                  <dt>Experience</dt>
+                  <dd>12+ Years <small>(Demo)</small></dd>
+                </div>
+                <div>
+                  <dt>Qualification</dt>
+                  <dd>MBBS, MD, DM Cardiology <small>(Demo)</small></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="about-content" data-reveal data-reveal-delay="100">
+            <span class="section-eyebrow">About the Physician &bull; Fictional Profile</span>
+            <h2 class="section-title">
+              Thoughtful cardiovascular medicine, guided by clarity and empathy.
+            </h2>
+
+            <p class="lead-copy">
+              In this fictional showcase profile, Dr. Aarav Sharma represents a senior clinical cardiologist with over 12 years of simulated hospital and private-practice experience in non-invasive diagnostics, hypertension management, and preventive heart care.
+            </p>
+
+            <p class="body-copy">
+              Educated in this conceptual biography with MBBS, MD in Internal Medicine, and DM in Cardiology credentials, Dr. Sharma's practice philosophy centers on unhurried communication—helping patients understand every test result, risk factor, and treatment step in plain, reassuring language.
+            </p>
+
+            <p class="body-copy">
+              Rather than rushing through routine checklists, his clinical approach pairs evidence-based cardiovascular protocols with practical lifestyle guidance tailored to each individual's daily routine and long-term wellbeing.
+            </p>
+
+            <div class="ethos-grid">
+              <div class="ethos-card">
+                <span class="ethos-card__number">01</span>
+                <h3>Evidence-Led Clarity</h3>
+                <p>Clear explanations of diagnostics, blood pressure targets, and preventive options.</p>
+              </div>
+              <div class="ethos-card">
+                <span class="ethos-card__number">02</span>
+                <h3>Preventive Focus</h3>
+                <p>Early risk identification and sustainable habits before complications develop.</p>
+              </div>
+            </div>
+
+            <p class="disclosure-inline">
+              <strong>Demo Disclosure:</strong> Dr. Aarav Sharma, his 12+ years of experience, and MBBS, MD, DM Cardiology qualifications are entirely fictional and created solely to demonstrate medical website design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medical Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">Cardiology Services</span>
+          <h2 class="section-title">Comprehensive Heart Care &amp; Diagnostics</h2>
+          <p class="section-subtitle">
+            Six core clinical pathways designed around early detection, accurate monitoring, and long-term cardiovascular resilience.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="service-card" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                <circle cx="20" cy="10" r="2" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Heart Health Consultation</h3>
+            <p class="service-card__desc">
+              One-on-one evaluation of chest discomfort, palpitations, fatigue, and family cardiac history with a clear care roadmap.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="Heart Health Consultation">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card" data-reveal data-reveal-delay="60">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">ECG &amp; Heart Monitoring</h3>
+            <p class="service-card__desc">
+              High-precision resting electrocardiograms and ambulatory rhythm tracking to detect arrhythmias and conduction irregularities.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="ECG & Heart Monitoring">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card" data-reveal data-reveal-delay="120">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />
+                <path d="M9.5 14.5h5M12 12v5" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Blood Pressure Management</h3>
+            <p class="service-card__desc">
+              Structured hypertension evaluation, medication optimization, and home blood pressure tracking for steady arterial control.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="Blood Pressure Management">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Preventive Cardiology</h3>
+            <p class="service-card__desc">
+              Proactive lipid management, metabolic screening, and early intervention strategies designed to protect long-term heart function.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="Preventive Cardiology">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card" data-reveal data-reveal-delay="60">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M7 14h2l2-4 2 6 2-3h2" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Cardiac Risk Assessment</h3>
+            <p class="service-card__desc">
+              Comprehensive profiling across biomarkers, blood pressure trends, and stress-related indicators to quantify personal risk.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="Cardiac Risk Assessment">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card" data-reveal data-reveal-delay="120">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+                <path d="M16.2 4.8 19 2M7.8 4.8 5 2" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Lifestyle &amp; Heart Health Guidance</h3>
+            <p class="service-card__desc">
+              Practical, sustainable nutrition, safe exercise pacing, sleep hygiene, and stress recovery plans built around real life.
+            </p>
+            <a href="#appointment" class="service-card__link" data-select-service="Lifestyle & Heart Health Guidance">
+              Request Consultation
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section class="section section--navy-band" id="appointment">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="booking-info" data-reveal>
+            <span class="section-eyebrow section-eyebrow--light">Schedule a Visit &bull; Demo Form</span>
+            <h2 class="section-title section-title--light">
+              Book an Appointment with Dr. Aarav Sharma
+            </h2>
+            <p class="booking-info__lead">
+              Select your preferred service, date, and consultation window below. This interactive module demonstrates the patient booking flow for private clinics.
+            </p>
+
+            <ul class="booking-highlights">
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m5 10.5 3.2 3.2L15 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>30-minute unhurried private consultations</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m5 10.5 3.2 3.2L15 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>Same-visit resting ECG &amp; vitals review</span>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m5 10.5 3.2 3.2L15 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>Instant interactive demo summary upon submit</span>
+              </li>
+            </ul>
+
+            <div class="booking-demo-note" role="note">
+              <strong>Interactive Demonstration Only:</strong> Submitting this form displays a sample confirmation preview and does not schedule an actual medical appointment or transmit patient data.
+            </div>
+          </div>
+
+          <div class="booking-card" data-reveal data-reveal-delay="100">
+            <form id="appointment-form" novalidate>
+              <div class="form-header">
+                <h3>Request Consultation</h3>
+                <span class="demo-tag">Demo Flow</span>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="patient-name">Patient Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="patient-name"
+                    name="patientName"
+                    placeholder="e.g., Rohan Verma"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-patient-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="phone-number">Phone Number <span aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="phone-number"
+                    name="phoneNumber"
+                    placeholder="e.g., +91 98XXX XXXXX"
+                    autocomplete="tel"
+                    required
+                  />
+                  <span class="field-error" id="error-phone-number" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="email-address">Email Address <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email-address"
+                    name="emailAddress"
+                    placeholder="e.g., name@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email-address" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="medical-service">Select Medical Service <span aria-hidden="true">*</span></label>
+                  <select id="medical-service" name="medicalService" required>
+                    <option value="">Choose a service...</option>
+                    <option value="Heart Health Consultation">Heart Health Consultation</option>
+                    <option value="ECG & Heart Monitoring">ECG &amp; Heart Monitoring</option>
+                    <option value="Blood Pressure Management">Blood Pressure Management</option>
+                    <option value="Preventive Cardiology">Preventive Cardiology</option>
+                    <option value="Cardiac Risk Assessment">Cardiac Risk Assessment</option>
+                    <option value="Lifestyle & Heart Health Guidance">Lifestyle &amp; Heart Health Guidance</option>
+                  </select>
+                  <span class="field-error" id="error-medical-service" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="appointment-date">Preferred Appointment Date <span aria-hidden="true">*</span></label>
+                  <input type="date" id="appointment-date" name="appointmentDate" required />
+                  <span class="field-error" id="error-appointment-date" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="appointment-time">Preferred Time <span aria-hidden="true">*</span></label>
+                  <select id="appointment-time" name="appointmentTime" required>
+                    <option value="">Select a time slot...</option>
+                    <option value="09:30 AM">09:30 AM (Morning)</option>
+                    <option value="11:00 AM">11:00 AM (Morning)</option>
+                    <option value="12:30 PM">12:30 PM (Midday)</option>
+                    <option value="03:30 PM">03:30 PM (Afternoon)</option>
+                    <option value="05:00 PM">05:00 PM (Evening)</option>
+                    <option value="06:15 PM">06:15 PM (Evening)</option>
+                  </select>
+                  <span class="field-error" id="error-appointment-time" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="additional-message">Additional Message <span class="optional">(Optional)</span></label>
+                  <textarea
+                    id="additional-message"
+                    name="additionalMessage"
+                    rows="3"
+                    placeholder="Share brief notes such as routine checkup, blood pressure review, or preferred language..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-submit">
+                Book Appointment
+              </button>
+            </form>
+
+            <!-- Demo Confirmation Panel (Hidden until valid submission) -->
+            <div class="booking-confirmation" id="booking-confirmation" hidden aria-live="polite">
+              <div class="confirmation-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M22 4 12 14.01l-3-3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="demo-tag">Demo Preview Confirmation</span>
+              <h3>Sample Request Received</h3>
+              <p class="confirmation-notice">
+                Thank you for testing the booking experience. <strong>No real appointment has been booked</strong>—Dr. Aarav Sharma and this clinic are fictional demonstration entities.
+              </p>
+
+              <dl class="confirmation-summary" id="confirmation-summary"></dl>
+
+              <button type="button" class="btn btn-secondary" id="reset-booking-btn">
+                Try Another Demo Booking
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Testimonials Section -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">Sample Demonstration Content</span>
+          <h2 class="section-title">Patient Experience Showcase</h2>
+          <p class="section-subtitle">
+            Illustrative feedback layouts demonstrating how patient stories appear on a modern private practice website.
+          </p>
+          <div class="sample-banner" role="note">
+            Notice: The testimonials below are <strong>fictional sample demonstration content</strong> and do not represent genuine patient reviews.
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card" data-reveal>
+            <div class="testimonial-card__top">
+              <div class="stars" aria-label="5 out of 5 stars (sample rating)">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <span class="sample-chip">Sample Review</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              &ldquo;Every detail of my blood pressure evaluation was explained calmly without medical jargon. Leaving the clinic with a clear, realistic preventive plan made all the difference.&rdquo;
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="avatar-initials" aria-hidden="true">RK</span>
+              <div>
+                <strong>Rajesh Kapoor</strong>
+                <span>Preventive Cardiology &bull; Fictional Sample</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-reveal data-reveal-delay="80">
+            <div class="testimonial-card__top">
+              <div class="stars" aria-label="5 out of 5 stars (sample rating)">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <span class="sample-chip">Sample Review</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              &ldquo;The clinic atmosphere feels serene and organized—nothing like a crowded hospital waiting room. My ECG review was thorough, timely, and deeply reassuring.&rdquo;
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="avatar-initials" aria-hidden="true">MN</span>
+              <div>
+                <strong>Meera Nair</strong>
+                <span>ECG &amp; Heart Monitoring &bull; Fictional Sample</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-reveal data-reveal-delay="160">
+            <div class="testimonial-card__top">
+              <div class="stars" aria-label="5 out of 5 stars (sample rating)">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <span class="sample-chip">Sample Review</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              &ldquo;Brought my father for a cardiac risk assessment. Having all diagnostics explained step by step gave our entire family confidence in his ongoing care.&rdquo;
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="avatar-initials" aria-hidden="true">AS</span>
+              <div>
+                <strong>Ananya Sen</strong>
+                <span>Cardiac Risk Assessment &bull; Fictional Sample</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section section--tinted" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Visit &amp; Contact &bull; Demo Information</span>
+          <h2 class="section-title">Clinic Location &amp; Consultation Hours</h2>
+          <p class="section-subtitle">
+            All address, phone, email, and map details below are fictional placeholder information for website demonstration.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card" data-reveal>
+            <div class="contact-card__header">
+              <h3>Clinic Details</h3>
+              <span class="demo-tag">Demo Info</span>
+            </div>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Fictional Clinic Address (Demo)</strong>
+                  <p>
+                    Suite 402, Meridian Heart &amp; Wellness Pavilion<br />
+                    Panchsheel Park, New Delhi 110017, India
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Fictional Phone (Demo)</strong>
+                  <p><a href="tel:+911101994200">+91 11 0199 4200</a> (Sample Number)</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Fictional Email (Demo)</strong>
+                  <p><a href="mailto:appointments@drsharma-cardiology.example">appointments@drsharma-cardiology.example</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 6v6l4 2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Clinic Working Hours (Demo)</strong>
+                  <dl class="hours-list">
+                    <div><dt>Mon &ndash; Fri</dt><dd>9:30 AM &ndash; 7:00 PM</dd></div>
+                    <div><dt>Saturday</dt><dd>10:00 AM &ndash; 3:00 PM</dd></div>
+                    <div><dt>Sunday</dt><dd>Closed</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Styled Interactive Google Maps Placeholder -->
+          <div class="map-placeholder" data-reveal data-reveal-delay="100" aria-label="Google Maps placeholder for New Delhi demo clinic">
+            <div class="map-canvas" role="region" aria-label="Illustrative New Delhi map placeholder">
+              <!-- Stylized SVG Map Grid -->
+              <svg class="map-svg" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="640" height="420" fill="#eef4fa" />
+                <!-- Parks -->
+                <rect x="82" y="36" width="150" height="95" rx="14" fill="#d9efe9" />
+                <rect x="415" y="255" width="155" height="105" rx="16" fill="#d9efe9" />
+                <!-- Secondary Streets -->
+                <g stroke="#dce6f2" stroke-width="6" fill="none">
+                  <path d="M0 90 H640" />
+                  <path d="M0 190 H640" />
+                  <path d="M0 305 H640" />
+                  <path d="M120 0 V420" />
+                  <path d="M265 0 V420" />
+                  <path d="M430 0 V420" />
+                  <path d="M555 0 V420" />
+                </g>
+                <!-- Major Arterials -->
+                <g stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none">
+                  <path d="M-20 250 Q 220 215, 340 205 T 660 155" />
+                  <path d="M310 -10 C 315 130, 335 260, 355 430" />
+                </g>
+                <g stroke="#bfd3ea" stroke-width="2" stroke-dasharray="6 6" fill="none">
+                  <path d="M-20 250 Q 220 215, 340 205 T 660 155" />
+                </g>
+                <!-- District Labels -->
+                <text x="102" y="88" fill="#5e7d8a" font-size="12" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">Hauz Khas Greens</text>
+                <text x="440" y="312" fill="#5e7d8a" font-size="12" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">Panchsheel Park</text>
+                <text x="148" y="236" fill="#64748b" font-size="11" font-family="Plus Jakarta Sans, sans-serif" font-weight="600">Outer Ring Rd</text>
+              </svg>
+
+              <!-- Map Pin -->
+              <div class="map-pin">
+                <span class="map-pin__pulse" aria-hidden="true"></span>
+                <span class="map-pin__dot" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </span>
+                <div class="map-pin__label">
+                  <strong>Dr. Aarav Sharma Clinic (Demo)</strong>
+                  <span>Panchsheel Park, New Delhi</span>
+                </div>
+              </div>
+
+              <!-- Map Overlay Toolbar -->
+              <div class="map-overlay-bar">
+                <div>
+                  <span class="demo-tag">Google Maps Placeholder</span>
+                  <p>Illustrative Clinic Map &bull; New Delhi (Demo Coordinates)</p>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="map-preview-btn">
+                  Directions Info
+                </button>
+              </div>
+            </div>
+
+            <div class="map-directions-toast" id="map-directions-toast" hidden>
+              <strong>Demo Directions Preview:</strong> Located in fictional Suite 402, Panchsheel Park, New Delhi &mdash; 5 minutes from Panchsheel Park Metro (Sample Landmark). No external map link is required for this demo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Appointment Button -->
+  <a href="#appointment" class="sticky-cta" id="sticky-cta" aria-label="Book an appointment">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect width="18" height="18" x="3" y="4" rx="2" />
+      <path d="M16 2v4M8 2v4M3 10h18" />
+    </svg>
+    <span>Book Appointment</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand brand--light">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                <path d="M8.5 11.5h2l1.2-2.2 1.6 4.2 1.2-2h1.5" />
+              </svg>
+            </span>
+            <span class="brand__text">
+              <strong>Dr. Aarav Sharma</strong>
+              <span>Senior Cardiologist &bull; Demo Website</span>
+            </span>
+          </a>
+          <p class="footer-brand__desc">
+            A healthcare web design showcase illustrating clean medical UX, warm editorial typography, and patient-first digital booking.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About Dr. Sharma</a></li>
+            <li><a href="#services">Medical Services</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#testimonials">Sample Testimonials</a></li>
+            <li><a href="#contact">Contact &amp; Hours</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Cardiology Services</h4>
+          <ul>
+            <li><a href="#services">Heart Health Consultation</a></li>
+            <li><a href="#services">ECG &amp; Heart Monitoring</a></li>
+            <li><a href="#services">Blood Pressure Management</a></li>
+            <li><a href="#services">Preventive Cardiology</a></li>
+            <li><a href="#services">Cardiac Risk Assessment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Demo Clinic Contact</h4>
+          <ul class="footer-contact-list">
+            <li>Panchsheel Park, New Delhi 110017 (Demo)</li>
+            <li>+91 11 0199 4200 (Demo)</li>
+            <li>appointments@drsharma-cardiology.example</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="current-year">2026</span> Dr. Aarav Sharma Cardiology Showcase. All doctor credentials, testimonials, and clinic details are fictional demonstration content.
+        </p>
+        <p class="footer-bottom__note">Not a live medical practice or booking service.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
